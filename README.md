@@ -37,11 +37,20 @@ and reduces duplicate-claim noise.
 ## Author
 
 Juan Cruz Maisu — Buenos Aires, Argentina — `juancmaisu@outlook.com` —
-[github.com/asastuai](https://github.com/asastuai). Author of the
-[Proof of Context](https://github.com/asastuai/proof-of-context) paper
-on attestation-as-settlement primitives for decentralized ML. Not
-affiliated with Eigen Labs, Anza, Solana Foundation, or the Percolator
-team.
+[github.com/asastuai](https://github.com/asastuai).
+
+Background work:
+
+- [Proof of Context](https://github.com/asastuai/proof-of-context) —
+  attestation-as-settlement primitives for decentralized ML
+- [SUR Protocol](https://github.com/asastuai/sur-protocol) —
+  agent-native Solana perp DEX with A2A dark pool, MCP server tooling,
+  and x402 settlement rails
+- [intent-cipher](https://crates.io/crates/intent-cipher) — published
+  Rust crate
+
+Not affiliated with Eigen Labs, Anza, Solana Foundation, or the
+Percolator team.
 
 I am not currently a claimant on Bounty 2 and have no submitted issue
 against `6qWZvU…`.
